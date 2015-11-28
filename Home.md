@@ -56,7 +56,7 @@ RetroShare team produces an [[Open Source|Open_source]] and free software projec
 ### Tips and Tricks
 
 * [[Integration with Unity (Ubuntu Natty)|Integration_with_Unity_(Ubuntu_Natty)]]
-* [[RetroShare Through Tor|RetroShare_Tor]] (alternatively: [RetroShare/retroshare-tor-documentation](https://github.com/RetroShare/retroshare-tor-documentation)
+* [[RetroShare Through Tor|RetroShare_Tor]] (alternatively: [RetroShare/retroshare-tor-documentation](https://github.com/RetroShare/retroshare-tor-documentation))
 * [[Extra plugins|Extra_plugins]]
 
 ### More Information
