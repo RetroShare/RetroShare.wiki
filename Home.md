@@ -25,7 +25,7 @@ Articles under the [GNU General Public License](http://www.gnu.org/copyleft/gpl.
 
 RetroShare is a [decentralized](https://en.wikipedia.org/wiki/Decentralized_computing), private and secure commmunication and sharing platform. RetroShare provides filesharing, chat, messages, forums and channels.
 
-RetroShare team produces an [[Open Source|Open_source]] and free software project under the [GNU General Public License](http://www.gnu.org/copyleft/gpl.html).
+RetroShare team produces an [[Open Source|Open-Source]] and free software project under the [GNU General Public License](http://www.gnu.org/copyleft/gpl.html).
 
 * Main article: [What is RetroShare](http://retroshare.sourceforge.net/wiki/index.php/Documentation:WhatisRetroShare)
 
@@ -37,9 +37,9 @@ RetroShare team produces an [[Open Source|Open_source]] and free software projec
 
 ### Get started
 
-* [[Installation Guide, and Quickstart|Installation_Guide]]
+* [[Installation Guide, and Quickstart|Installation-Guide]]
 
-* [[Options and Plugins|Configuration_and_Tools]]
+* [[Options and Plugins|Configuration-and-Tools]]
 
 ### Compile RetroShare Yourself
 
@@ -47,7 +47,7 @@ RetroShare team produces an [[Open Source|Open_source]] and free software projec
 
 ### Support / Get Help
 
-* [[FAQ|Frequently_Asked_Questions]]
+* [[FAQ|Frequently-Asked-Questions]]
 * [[Documentation]]
 * [Web forum](http://retroshare.sourceforge.net/forum/) (official)
 * [Change log](https://github.com/RetroShare/RetroShare)
@@ -55,15 +55,15 @@ RetroShare team produces an [[Open Source|Open_source]] and free software projec
 
 ### Tips and Tricks
 
-* [[Integration with Unity (Ubuntu Natty)|Integration_with_Unity_(Ubuntu_Natty)]]
-* [[RetroShare Through Tor|RetroShare_Tor]] (alternatively: [RetroShare/retroshare-tor-documentation](https://github.com/RetroShare/retroshare-tor-documentation))
-* [[Extra plugins|Extra_plugins]]
+* [[Integration with Unity (Ubuntu Natty)|Integration-with-Unity-(Ubuntu-Natty)]]
+* [[RetroShare Through Tor|RetroShare-Tor]] (alternatively: [RetroShare/retroshare-tor-documentation](https://github.com/RetroShare/retroshare-tor-documentation))
+* [[Extra plugins|Extra-plugins]]
 
 ### More Information
 
-* [[RetroShare's websites|RetroShare_Sites]] list
-* [[RetroShare in the News|RetroShare_in_the_News]]
-* [[Contact|Contact_RetroShare]] the team
+* [[RetroShare's websites|RetroShare-Sites]] list
+* [[RetroShare in the News|RetroShare-in-the-News]]
+* [[Contact|Contact-RetroShare]] the team
 
 ## Contribute
 
@@ -71,15 +71,15 @@ RetroShare team produces an [[Open Source|Open_source]] and free software projec
 
 In this section, you can find how you can help and participate in the RetroShare project, you being a programmer or not.
 
-* [[Help RetroShare|Help_RetroShare]]
-* [[Report Bugs|Report_Bugs]]
+* [[Help RetroShare|Help-RetroShare]]
+* [[Report Bugs|Report-Bugs]]
 * ["Contribute and help the RetroShare project" topic](http://retroshare.sourceforge.net/forum/viewforum.php?f=3), on the official forum
 
 ### Developers' Corner
 
 RetroShare Team is also a development community that you can join. You can help RetroShare by developing, doing artwork, doing translations ...
 
-* [[Developer's Corner|Developers_Corner]] contains various information relevant to development: Howtos, work in progress, ...
+* [[Developer's Corner|Developers-Corner]] contains various information relevant to development: Howtos, work in progress, ...
 
 See also:
 
