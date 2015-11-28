@@ -1,7 +1,7 @@
 **Open Source** is a way to license software. This type of software allows you to:
 
 * Share the software with your friends for free
-* View and edit the [[source code|Source_Code]]
+* View and edit the [source code](https://github.com/RetroShare/RetroShare)
 * Use the software in your own open source projects
 
 Normally you can download the software from a website for free
