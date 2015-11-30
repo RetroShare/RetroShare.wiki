@@ -12,4 +12,4 @@ RetroShare - это платформа, которая устанавливае�
 * Аудио и видео связь
 
 ***
-_Other languages: • ‎[[English|What is RetroShare]] • [[German|DE:What is RetroShare]] • [[French|FR:What is RetroShare]]_
+_Other languages: • ‎[[English|What is RetroShare?]] • [[German|DE:What is RetroShare?]] • [[French|FR:What is RetroShare?]]_
