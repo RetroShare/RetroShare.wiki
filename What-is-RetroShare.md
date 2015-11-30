@@ -10,3 +10,6 @@ Communication services in RetroShare:
 * Messages to friends
 * Forums
 * Voice over IP
+
+***
+_Other languages: • ‎[[English|What is RetroShare]] • [[German|DE:What is RetroShare]] • [[French|FR:What is RetroShare]] • ‎[[Russian|RU:What is RetroShare]]_
