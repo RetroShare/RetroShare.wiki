@@ -1,10 +1,10 @@
 ### Contents 
-1. [A Short Introduction to PGP](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model/_edit#a-short-introduction-to-pgp)
-  1. [Asymmetric Encryption](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model/_edit#asymmetric-encryption)
-  2. [Web of Trust](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model/_edit#web-of-trust)
-2. [RetroShare and PGP](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model/_edit#retroshare-and-pgp)
-3. [Local Encryption](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model/_edit#local-encryption)
-4. [Spying on RetroShare Communications](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model/_edit#spying-on-retroshare-communications)
+1. [A Short Introduction to PGP](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model#a-short-introduction-to-pgp)
+  1. [Asymmetric Encryption](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model#asymmetric-encryption)
+  2. [Web of Trust](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model#web-of-trust)
+2. [RetroShare and PGP](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model#retroshare-and-pgp)
+3. [Local Encryption](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model#local-encryption)
+4. [Spying on RetroShare Communications](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model#spying-on-retroshare-communications)
 
 ## A Short Introduction to PGP
 
