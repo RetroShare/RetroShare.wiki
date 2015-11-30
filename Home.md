@@ -27,7 +27,7 @@ RetroShare is a [decentralized](https://en.wikipedia.org/wiki/Decentralized_comp
 
 RetroShare team produces an [[Open Source|Open-Source]] and free software project under the [GNU General Public License](http://www.gnu.org/copyleft/gpl.html).
 
-* Main article: [What is RetroShare](http://retroshare.sourceforge.net/wiki/index.php/Documentation:WhatisRetroShare)
+* Main article: [[What is RetroShare|What-is-RetroShare]]
 
 ### RetroShare is available on several OS
 
