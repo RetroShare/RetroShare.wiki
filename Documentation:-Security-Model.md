@@ -1,16 +1,16 @@
 ### Contents 
-1. A short introduction to PGP
-  1. Asymmetric encryption
-  2. Web of Trust
-2. RetroShare and PGP
-3. Local encryption
-4. How can RetroShare communication be spied
+1. [A Short Introduction to PGP](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model/_edit#a-short-introduction-to-pgp)
+  1. [Asymmetric Encryption](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model/_edit#asymmetric-encryption)
+  2. [Web of Trust](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model/_edit#web-of-trust)
+2. [RetroShare and PGP](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model/_edit#retroshare-and-pgp)
+3. [Local Encryption](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model/_edit#local-encryption)
+4. [Spying on RetroShare Communications](https://github.com/RetroShare/RetroShare/wiki/Documentation%3A-Security-Model/_edit#spying-on-retroshare-communications)
 
-## A short introduction to PGP
+## A Short Introduction to PGP
 
 Since RetroShare makes heavy use of PGP, we want to make a (very) short introduction to asymmetric encryption here. If you know about PGP already, you can skip this chapter.
 
-### Asymmetric encryption
+### Asymmetric Encryption
 
 PGP uses asymmetric encryption.
 
@@ -95,7 +95,7 @@ Content of the certificate:
 * The external IP is only helpful, if it is still valid. In most cases (home setup), the external IP change every 24h (according the ISPs), but this doesn't matter, as RetroShare can figure this out by itself by using the DHT or the Discovery system.
 If you export your key to a *.rsc file, you can email it, put it on an USB-stick etc. without getting bothered by encoding issues.
 
-### Local encryption
+## Local Encryption
 
 RetroShare has some config data, where e.g. the friend list, the forum posts etc. are saved on your harddisk. RetroShare encrypts all his config data saved onto your computer with your public key.
 
@@ -103,7 +103,7 @@ If RetroShare is not running, someone with physical access (like family members,
 
 Your private key is encrypted with a password to prevent attackers from getting access to it from your hard drive, so use a strong password to protect it.
 
-### Spying on RetroShare Communications
+## Spying on RetroShare Communications
 
 RetroShare makes it very hard for an outside attacker to read the data (chat, files, forums) you and your friend are sharing with each other.
 
