@@ -88,3 +88,6 @@ The only attacks known to work on the RetroShare network, from most to least lik
 This page is part of RetroShare Documentation
 
 Permission is granted to copy, distribute and/or modify this document under the terms of the [GNU General Public License](http://www.gnu.org/copyleft/gpl.html) as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
+
+***
+_Other languages: • [[German|DE:Documentation:-Security-Model]] • [[French|FR:Documentation:-Security-Model]] • ‎[[Russian|RU:Documentation:-Security-Model]]_
