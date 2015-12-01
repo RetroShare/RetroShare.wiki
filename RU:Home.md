@@ -1,7 +1,8 @@
-### [[Что такое RetroShare?|RU:What-is-RetroShare?]]
-RetroShare - это децентрализованная, приватная и защищенная платформа для коммуникаций. Она позволяет обмениваться файлами и сообщениями, использовать чат, форумы и каналы.
+RetroShare — децентрализованная, приватная и защищенная платформа для коммуникаций. Она позволяет обмениваться файлами и сообщениями, использовать чат, форумы и каналы. Это свободный и открытый ([[open source|RU:Open-Source]]) проект, который распространяется под лицензией [GNU GPL](http://www.gnu.org/licenses/gpl-3.0.ru.html).
 
-RetroShare - свободный и открытый ([[open source|RU:Open-Source]]) проект, который распространяется под лицензией [GNU GPL](http://www.gnu.org/licenses/gpl-3.0.ru.html).
+* [[Что такое RetroShare?|RU:What-is-RetroShare?]]
+* [[Безопасность RetroShare|RU:Documentation:-Security-Model]]
+
 ### Внешние ссылки
 
 * http://retroshare.org/ - Официальный сайт RetroShare
