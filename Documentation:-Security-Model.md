@@ -36,35 +36,7 @@ That's all we need to know to use RetroShare. If you are interested in details, 
 
 ## RetroShare and PGP
 
-RetroShare uses PGP certificates to authenticate your friends. It supports two forms of certificates, the old one (default PGP certificates) and a new format.
-
-A RetroShare certificate in the old format looks like this:
-
-```
------BEGIN PGP PUBLIC KEY BLOCK-----
-Version: OpenPGP:SDK v0.9
-
-xsBNBFC7TisBCACv2ArHtkC98bX2le34yME7wwxxia3+giC8UUil2JIoCKnrD53U
-j7AeqROyDnct490CNmPRJaBaz99dSPT5o7ZVWQixS+cg8a2MUK8C4P/to0KF3U0A
-68mt1aJYxOuiDvD3Srz/cccaUqXslZI+Dg/9fXr9e85mKfeejqbWjayMWxXtnJr2
-/SisaNOwlzdH0vIrHD7bSKnO4AhZ/DgIA0AzWDshMdwL1gJGXls3rm33Q9ZhwAg3
-nI5UM9f5X29x8pC+2ITjiOKX9OO4z5xSEW0SQO6Pf4/fgzznhPxUyqaCXqHycEn+
-JsCSGj78J7uzJ6NiETFrPvoU/jckIvoT1yXBABEBAAHNLnNvbWUgbmljayAoR2Vu
-ZXJhdGVkIGJ5IFJldHJvU2hhcmUpIDxubyBlbWFpbD7CwF8EEwECABMFAlC7TisJ
-ENfaJ5Bculk3AhkBAACoXQgAjIFM2KsRct2Mh2/yrbRxvwOrPUOKvGJYWUTALXO+
-fLE+5z6AIJacqwQSKRd/BT9/yPa6pWGuw/XB58Ue9fC2U5QoazBG/xtqc4P9/z2K
-jXLJupFLOHUvq1QhpU8tLB9a7hze41/9FpnwgmMySibMhz1wgCdVUG2bgMtJYSTz
-nEbZrnIpgu454EIFEZTI4leYZhp3/KxzydVQ+JSsWPK5ruoYBYBj92w/D9/mDF3Q
-lJE90n0bmCWrMaiT6zLA/o1irUXhilVmYig0SpwYv/cQAbIcoX520+qpTejVQrj7
-iYUVewaiJr9R18x7C+3OJOP2JimGk9xjL/JwXamSxAsRVQ==
-=uOXr
------END PGP PUBLIC KEY BLOCK-----
---SSLID--89c13eae231c5dc6b245765b20f4e29e;--LOCATION--some place;
---LOCAL--192.168.1.1:7812;--EXT--10.142.125.245:7812;
---DYNDNS--mysubdomain.example.com;
-```
-
-The new format looks like this:
+RetroShare uses PGP certificates to authenticate your friends. A RetroShare certificate looks like this:
 
 ```
 Af8AZXVbxsBNBFBq+SABCADfBXgKPDeC4Q6gnOaywnx9XTRcdQQYGvbWAOcygGDx
@@ -82,9 +54,6 @@ RROqu8XXQj/0xPf8QI8osxl2rH3LRx/c2CooPIQIcX64vqaVaol4P7FnTC7czUq+
 xdlS/d9gBPkqsbl0j16P56wBmu02NfEBQlxEgwAXiJHKAgZP0FxzBP4DBsCoAncE
 /gQABgh0ZXN0MWxvYwUQCCw1pLwJuX1PTasINX94pQ==
 ```
-
-Both certificate formats contain the same information, for example, the second format also contains the IP address.
-In a future version of RetroShare the new format will become the default. It is easier to parse and more robust than the old format.
 
 Content of the certificate:
 
