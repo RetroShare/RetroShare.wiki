@@ -1,4 +1,4 @@
-RetroShare is the next generation of [peer to peer file sharing](https://en.wikipedia.org/wiki/Peer-to-peer_file_sharing) networks. Unlike classic peer to peer softwares, RetroShare only connects to trusted friends and not just anyone, this is called a [friend-to-friend (F2F)](https://en.wikipedia.org/wiki/Friend-to-friend) network.
+RetroShare is the next generation of [peer to peer file sharing](https://en.wikipedia.org/wiki/Peer-to-peer_file_sharing) network. Unlike classic peer to peer softwares, RetroShare only connects to trusted friends and not just anyone, this is called a [friend-to-friend (F2F)](https://en.wikipedia.org/wiki/Friend-to-friend) network.
 
 The problem with existing filesharing networks is that you have no control over who you share information with. I don't want to share with the whole wide world, but I would love to share stuff with my friends. But this is not easy to do, safely and securely, over the Internet.
 
