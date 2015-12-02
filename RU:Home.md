@@ -2,6 +2,7 @@ RetroShare — децентрализованная, приватная и за�
 
 * [[Что такое RetroShare?|RU:What-is-RetroShare?]]
 * [[Безопасность RetroShare|RU:Documentation:-Security-Model]]
+* [[Параметры настройки|RU:Documentation:-Options]]
 
 ### Внешние ссылки
 
