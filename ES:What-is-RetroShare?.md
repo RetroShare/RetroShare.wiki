@@ -11,3 +11,5 @@ RetroShare is basically a platform that establishes [cifrado](https://es.wikiped
 * Messages to friends
 * [[Forums|Documentation:Forums]]
 * [[Voice over IP|Documentation:VOIP]]
+
+_Idioma: [[English|What is RetroShare?]] | [[German|DE:What is RetroShare?]] | [[Russian|RU:What is RetroShare?]] | [[Español|ES:What is RetroShare?]]_
