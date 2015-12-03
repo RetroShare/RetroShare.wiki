@@ -12,4 +12,4 @@ Communication services in RetroShare:
 * Voice over IP
 
 ***
-_Other languages: • [[German|DE:What is RetroShare?]] • [[French|FR:What is RetroShare?]] • ‎[[Russian|RU:What is RetroShare?]]_
+_Other languages: • [[German|DE:What is RetroShare?]] • [[French|FR:What is RetroShare?]] • ‎[[Russian|RU:What is RetroShare?]] • [[Español|ES:What is RetroShare?]]_
