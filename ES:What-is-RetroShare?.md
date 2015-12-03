@@ -10,4 +10,4 @@ RetroShare is basically a platform that establishes [cifrado](https://es.wikiped
 * Private or public [[chat lobbies|Documentation:Chat Lobbies]], that allow chatting with friends and friends of friends
 * Messages to friends
 * [[Forums|Documentation:Forums]]
-* [[Voice over IP|Documentation:VOIP]
+* [[Voice over IP|Documentation:VOIP]]
