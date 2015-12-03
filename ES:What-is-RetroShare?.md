@@ -7,7 +7,7 @@ RetroShare is basically a platform that establishes [cifrado](https://es.wikiped
 ### Communication services in RetroShare:
 
 * Private chat with friends
-* Private or public chat lobbies, that allow chatting with friends and friends of friends
+* Private or public [[chat lobbies|Documentation:Chat Lobbies]], that allow chatting with friends and friends of friends
 * Messages to friends
-* Forums
-* Voice over IP
+* [[Forums|Documentation:Forums]]
+* [[Voice over IP|Documentation:VOIP]
