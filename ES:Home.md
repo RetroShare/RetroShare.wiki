@@ -83,3 +83,5 @@ See also:
 * http://retroshare.org - RetroShare main web site
 * https://retroshareteam.wordpress.com/ - RetroShare developer blog]
 * http://retroshare.wikidot.com - Unofficial wiki
+
+_Otros idiomas: • [[English|Home]] • [[German|DE:Home]] • [[French|FR:Home]] • ‎[[Russian|RU:Home]] • [[Español|ES:Home]]_
