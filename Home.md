@@ -92,4 +92,4 @@ See also:
 * http://retroshare.wikidot.com - Unofficial wiki
 
 ***
-_Other languages: • [[German|DE:Home]] • [[French|FR:Home]] • ‎[[Russian|RU:Home]] [[Español|ES:Home]]_
+_Other languages: • [[German|DE:Home]] • [[French|FR:Home]] • ‎[[Russian|RU:Home]] • [[Español|ES:Home]]_
