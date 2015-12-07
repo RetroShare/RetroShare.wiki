@@ -20,5 +20,8 @@ RetroShare хранит на жёстком диске некоторые слу
 
 Итак, если Ваш компьютер не кишит троянами и Вы обмениваетесь сертификатами с осторожностью, то RetroShare — весьма безопасный способ коммуникации.
 
+## См. также
+* [Cryptography and Security in Retroshare](https://retroshareteam.wordpress.com/2012/12/28/cryptography-and-security-in-retroshare/)
+
 ***
 _Other languages: • ‎[[English|Documentation:-Security-Model]] • [[German|DE:Documentation:-Security-Model]] • [[French|FR:Documentation:-Security-Model]]_
