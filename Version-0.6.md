@@ -64,13 +64,13 @@ Example (Linux) of pathnames to the files of a RetroShare user profile:
 
 Note: v0.5 and v0.6 can run simultaneously on a same computer.
 
-See also : [[Documentation:Configuration Files]]
+See also : [[Documentation: Configuration Files]]
 
 ### How to export files partially downloaded from v0.5 to v0.6
 
 You may want to use this trick if you have several large files which are only partially downloaded when you switch from v0.5 to v0.6. This will only work if a peer sharing the same file is running RetroShare v0.6.
 
-Note: To find the location of the "Partials" folder you can read : [[Documentation:Configuration Files]]
+Note: To find the location of the "Partials" folder you can read : [[Documentation: Configuration Files]]
 
 1. Run RetroShare v0.6
 2. With RetroShare v0.6 search for the same file name (and size). Start download it for some KB (1 MB is enough), RetroShare will then create a file in the "Partials" folder
