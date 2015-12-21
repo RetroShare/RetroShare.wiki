@@ -17,9 +17,10 @@
 
 ### ¿Cuál es RetroShare?
 
-RetroShare es un descentralizado, privado y seguro, plataforma de commmunication. RetroShare proporciona comparticion de archivos, chat, mensajes, foros y canales.
+RetroShare es un descentralizado, privado, y seguro plataforma de 
+comunicación. RetroShare proporciona comparticion de archivos, chat, mensajes, foros y canales.
 
-RetroShare team produces an Open Source and free software project under the GNU General Public License.
+El equipo RetroShare produce un proyecto de software libre y de código abierto con la [Licencia Pública General de GNU](http://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html) (inglés).
 
 * Artículo principal: [[¿Cuál es RetroShare?|ES:What is RetroShare?]]
 
@@ -72,7 +73,7 @@ En esta sección, usted puede encontrar como usted puede ayudar y participar en 
 
 El equipo de RetroShare es también una comunidad de desarrollo que usted puede unir. Usted puede ayudar a RetroShare por desarrollando, haciendo el material gráfico, haciendo traducciones ...
 
-[[Developer's Corner|ES:Developer's Corner]] contains various information relevant to development: Howtos, work in progress, ...
+[[Developer's Corner|ES:Developer's Corner]] contiene diversa información relevante para el desarrollo: tutoriales, trabajo en progreso, etc.
 
 See also:
 
@@ -80,8 +81,8 @@ See also:
 
 ## External link
 
-* http://retroshare.org - RetroShare main web site
-* https://retroshareteam.wordpress.com/ - RetroShare developer blog]
-* http://retroshare.wikidot.com - Unofficial wiki
+* http://retroshare.org - La página web principal de RetroShare
+* https://retroshareteam.wordpress.com/ - Blog de los Desarrolladores de RetroShare
+* http://retroshare.wikidot.com - Wiki no oficial
 
-_Otros idiomas: • [[English|Home]] • [[German|DE:Home]] • [[French|FR:Home]] • ‎[[Russian|RU:Home]] • [[Español|ES:Home]]_
+_Otros idiomas: • [[English|Home]] • [[German|DE:Home]] • [[French|FR:Home]] • ‎[[Russian|RU:Home]] • Español_
