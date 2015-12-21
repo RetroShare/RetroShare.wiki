@@ -30,7 +30,7 @@ Version 0.6 (RC1 released in june 2015) is full of brand new functionalities :
 
 ### Options > Permissions
 
-This new window allow to expert users to disable some features for some friends.
+This new window allows users to enable or disable individual features for each friend.
 
 * disc : share discovery data ?
 * chat :
@@ -49,7 +49,7 @@ This new window allow to expert users to disable some features for some friends.
 * gxsposted : share posted data. The new service named "Posted" (inspired from the plugin LinksCloud of v0.5)
 * gxschannels : share channels data
 * gxscircle : share circles data. Not enabled in RC1 nor RC2
-* rtt : [Round-trip delay time](https://en.wikipedia.org/wiki/Round-trip_delay_time) ?
+* rtt : [Round-trip delay time](https://en.wikipedia.org/wiki/Round-trip_delay_time)
 
 ## Misc
 
@@ -68,19 +68,19 @@ See also : [[Documentation:Configuration Files]]
 
 ### How to export files partially downloaded from v0.5 to v0.6
 
-You may use this trick if you have huge files (several gigabytes) unfinished. This is only possible if a peer sharing the same file is running RetroShare v0.6.
+You may want to use this trick if you have several large files which are only partially downloaded when you switch from v0.5 to v0.6. This will only work if a peer sharing the same file is running RetroShare v0.6.
 
 Note: To find the location of the "Partials" folder you can read : [[Documentation:Configuration Files]]
 
-* Run RetroShare v0.6
-* With RetroShare v0.6 search for the same file name (and size). Start download it for some KB (1 MB is enough), RetroShare will then create a file in the "Partials" folder
-* Quit RetroShare v0.6
-* Run RetroShare v0.5, to find the exact file name of the partial file: tab "File sharing", tab "Downloads", right click on the file name, choose "Details", read the line "File hash"
-* In the "Partials" folder of RetroShare v0.5 search the file with the same file name (the file hash)
-* Copy the file that have the same file name from the "Partials" folder of v0.5 to the "Partials" folder of RetroShare v0.6
-* You can quit RetroShare v0.5
-* Run RetroShare v0.6, tab "File sharing", tab "Downloads", right click on the partial file name then click "Force Check" (note: in "Details", it makes all chunks yellow: RS will find hash for each of them and compare the data)
-* End. Let several minutes to RetroShare while it finish the check process.
+1. Run RetroShare v0.6
+2. With RetroShare v0.6 search for the same file name (and size). Start download it for some KB (1 MB is enough), RetroShare will then create a file in the "Partials" folder
+3. Quit RetroShare v0.6
+4. Run RetroShare v0.5, to find the exact file name of the partial file: tab "File sharing", tab "Downloads", right click on the file name, choose "Details", read the line "File hash"
+5. In the "Partials" folder of RetroShare v0.5 search the file with the same file name (the file hash)
+6. Copy the file that have the same file name from the "Partials" folder of v0.5 to the "Partials" folder of RetroShare v0.6
+7. You can quit RetroShare v0.5
+8. Run RetroShare v0.6, tab "File sharing", tab "Downloads", right click on the partial file name then click "Force Check" (note: in "Details", it makes all chunks yellow: RS will find hash for each of them and compare the data)
+9. End. Let several minutes to RetroShare while it finish the check process.
 
 ### Linux: Can not restart RetroShare v0.6 RC1 (it says it's already running)
 
