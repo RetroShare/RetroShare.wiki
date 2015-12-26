@@ -144,7 +144,7 @@ libretroshare stores it configuration in a series of files. This is typically pa
 
 ### Transport Layer
 
-This is described in more detail in the [[Transport Layer design document|Documentation - Transport Layer]] (TODO)
+This is described in more detail in the [[Transport Layer design document|Documentation: Transport Layer]] (TODO)
 
 #### Introduction / Usage
 
@@ -164,7 +164,7 @@ If the peer is offline, then the packets are destroyed. (Unreliable Delivery)
 
 #### Design / Model
 
-See the [[Transport Layer|Documentation - Transport Layer]] documentation
+See the [[Transport Layer|Documentation: Transport Layer]] documentation
 
 #### Configuration
 
@@ -176,13 +176,13 @@ See the [[Transport Layer|Documentation - Transport Layer]] documentation
 
 #### Introduction / Usage
 
-The role of the connection manager is to determine which of you friends are online, and establish connections to them - if possible. The Connection Manager, is therefore a key component, and interfaces with the [[Transport Layer|Documentation: Transport Layer]], Authentication Manager. It is responsible for controlling the DHT and UPnP components, and also interacts with the [[AutoDiscovery Service|Documentation - AutoDiscovery]].
+The role of the connection manager is to determine which of you friends are online, and establish connections to them - if possible. The Connection Manager, is therefore a key component, and interfaces with the [[Transport Layer|Documentation: Transport Layer]], Authentication Manager. It is responsible for controlling the DHT and UPnP components, and also interacts with the [[AutoDiscovery Service|Documentation: AutoDiscovery]].
 
 #### Interface / Exports.
 
-The connection manager Interface is available to all objects in [[libretroshare|Documentation - libretroshare]]. It can be used to add and remove friends and modify their configuration (IP Address etc)
+The connection manager Interface is available to all objects in [[libretroshare|Documentation: libretroshare]]. It can be used to add and remove friends and modify their configuration (IP Address etc)
 
-This interface is also exported to the external [[GUI Interface|Documentation - GUI]].
+This interface is also exported to the external [[GUI Interface|Documentation: GUI]].
 
 There is also a callback interface that modules can register with, which is called when the state of a peer changes.
 
@@ -192,7 +192,7 @@ There is also a callback interface that modules can register with, which is call
 
 #### Configuration
 
-The state of each peer is stored vi [[p3configMgr|Documentation - p3configMgr]] interface.
+The state of each peer is stored vi [[p3configMgr|Documentation: p3configMgr]] interface.
 
 #### Use Cases / Interactions.
 
@@ -206,7 +206,7 @@ Validates peer certificates, and ensures that your friends are properly authenti
 
 #### Interface / Exports.
 
-There is a generic [[p3AuthMgr Interface|Documentation - p3AuthMgr]] which is provided to all of [[libretroshare|Documentation - libretroshare]].
+There is a generic [[p3AuthMgr Interface|Documentation: p3AuthMgr]] which is provided to all of [[libretroshare|Documentation: libretroshare]].
 
 #### Resources.
 
@@ -215,7 +215,7 @@ There is a generic [[p3AuthMgr Interface|Documentation - p3AuthMgr]] which is pr
 
 #### Design / Model
 
-Primarily interfaces with [OpenSSL](https://en.wikipedia.org/wiki/OpenSSL) / [[XPGP_KeyRing|Documentation - XPGP_KeyRing]].
+Primarily interfaces with [OpenSSL](https://en.wikipedia.org/wiki/OpenSSL) / [[XPGP_KeyRing|Documentation: XPGP_KeyRing]].
 
 #### Configuration
 
