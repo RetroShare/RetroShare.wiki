@@ -28,7 +28,7 @@ Forums can also be "Authenticated" that means anonymous posts are not allowed an
 
 ## Implementation
 
-Forums are implemented using the [[RetroShare Cache System|Documentation: Cache System]].
+Forums are implemented using the [[RetroShare Cache System|Cache system code overview]].
 
 ## Automatic expiration
 
