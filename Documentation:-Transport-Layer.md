@@ -1,0 +1,1 @@
+Local IP addresses are collected by getLocalAddresses(), eventual natted IP addresses are reported by other peers and also discovered via web services like checkip.dyndns.org.
