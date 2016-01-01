@@ -1,0 +1,23 @@
+RetroShare IP Networking and Transport layers
+=============================================
+
+// This page is written using Asciidoc syntax
+
+Right now on RetroShare there is no clear distinction between IP Networking layer and Transport layer.
+
+Local IP addresses are collected by `getLocalAddresses(...)`, eventual natted IP addresses are reported by other peers via `p3discovery2` and/or discovered via web services like checkip.dyndns.org.
+
+IP addresses plus other connectivity information are stored as `peerState` class, `p3PeerMgrIMPL` holds connectivity informations about the RetroShare instance itself and the other peers as you can see in the following code snippet.
+
+[source,cpp]
+----------------------------------------------------------------------
+	peerState mOwnState;
+
+	std::map<RsPeerId, peerState> mFriendList;	// <SSLid , peerState>
+	std::map<RsPeerId, peerState> mOthersList;
+
+	std::map<RsPeerId,sockaddr_storage> mReportedOwnAddresses;
+----------------------------------------------------------------------
+
+TODO:
+Import info from old wiki http://retroshare.sourceforge.net/wiki/index.php/Networking_code_overview
