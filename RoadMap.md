@@ -6,10 +6,10 @@ Done:
 * :white_check_mark: Voip improvements (Notify by Sound, Ringing, Toaster, Fullscreen Mode for Video Chat)
 * :white_check_mark: Signed Forums/Lobbies
 * :white_check_mark: Reputation System
+* :white_check_mark: Implement Contact list for People
 
 Todo:
 * :white_medium_square: Implement QtAV to RetroShare and this https://github.com/RetroShare/RetroShare/issues/16
-* :white_medium_square: Implement Contact list for People
 * :white_medium_square: Enable CIRCLES (needs some additional crypto, but we're close) 
 * :white_medium_square: Make distant chat more reliable (ensure transport) 
 * :white_medium_square: Make the GUI less complicated for newcomers 
