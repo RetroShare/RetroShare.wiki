@@ -19,5 +19,7 @@ IP addresses plus other connectivity information are stored as `peerState` class
 	std::map<RsPeerId,sockaddr_storage> mReportedOwnAddresses;
 ----------------------------------------------------------------------
 
+each service has a 16bit id. every item starts with 8bit version 16bit service and 8bit subitem. this makes 32bit item id
+
 TODO:
 Import info from old wiki http://retroshare.sourceforge.net/wiki/index.php/Networking_code_overview
