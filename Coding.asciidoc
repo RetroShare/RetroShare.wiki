@@ -1,0 +1,12 @@
+== Code
+
+Start by getting the RetroShare from our git repoistory link:https://github.com/RetroShare/RetroShare[git repoistory].
+
+Then make sure to read the link:https://github.com/RetroShare/RetroShare/blob/master/README.md[README.md] file in the main RetroShare source directory.
+
+In the link:https://github.com/RetroShare/RetroShare/blob/master/README.md[README.md] you can find information about building that is the next step to do.
+
+
+== Coding Style Guide
+
+Although initial coding of RetroShare did not followed any particular coding style, we would like to start using a strict coding style. Officially RetroShare is using the link:http://en.wikipedia.org/wiki/Indent_style#Allman_style[Allman style].
