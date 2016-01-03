@@ -1,6 +1,3 @@
-Reporting a bug
-===============
- 	
 If you find any bugs, or if you experience any crashes, then we would very much like to hear about the issue. Here are some detailed information on how to submit useful bug reports.
 
 Follow the bugs policy.
