@@ -7,9 +7,10 @@ In the link:https://github.com/RetroShare/RetroShare/blob/master/README.md[READM
 
 == Coding Style
 
-Although initial coding of RetroShare did not followed any particular coding style, we would like to start using a strict coding style. It can happen to you that while you read the code you start hating who written it because she didn't followed the code convention, in that case pleas avoid to drop an non-constructive rant in public or doing something worse and try to chill out before expressing your opinion remembering that RetroShare code has been written by volunteers and that they are nice people despite the fact you are suffering reading some part of the code.
+Although initial coding of RetroShare did not followed any particular coding style, we would like to start using a strict coding style. It can happen to you that while you read the code you start hating who written it because she didn't followed the code convention, in that case please avoid to drop an non-constructive rant in public or doing something worse and try to chill out before expressing your opinion remembering that RetroShare code has been written by volunteers and that they are nice people despite the fact you are suffering reading some part of the code.
 
-Officially RetroShare is using the link:http://en.wikipedia.org/wiki/Indent_style#Allman_style[Allman indent style] using tabulator as indent char +\t+ not the white space which is used for alignment and as separator. Plese keep your lines under 80 columns unless it doesn't cause the code to look ugly to facilitate code editing and diff also on small screens.
+Officially RetroShare is using the link:http://en.wikipedia.org/wiki/Indent_style#Allman_style[Allman indent style] using tabulator as indent char +\t+ not the white space which is used for alignment and as separator. This choice that have many advantage is motivated not by tastes but in respect of every developer, if you use spaces (for example 8 spaces) for indentation every developers are forced to see same number of spaces for each indent thus causing developers with little screen hating you, instead if you use tabulators each developer can configure his editor to display them the size they feel more comfortable.
+Please keep your lines under 80 columns unless it doesn't cause the code to look ugly to facilitate code editing and diff also on small screens.
 
 
 == Bad Practices
