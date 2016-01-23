@@ -50,7 +50,7 @@ RetroShare team produces an [[Open Source|Open-Source]] and free software projec
 * [[FAQ|Frequently-Asked-Questions]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Frequently_Asked_Questions)
 * [[Documentation]]
 * [Web forum](http://retroshare.sourceforge.net/forum/) (official)
-* [Change log](https://github.com/RetroShare/RetroShare)
+* [Change log](https://github.com/RetroShare/RetroShare/commits/master)
 * [via Webchat](https://webchat.freenode.net/?channels=retroshare%7Circ)
 
 ### Tips and Tricks
