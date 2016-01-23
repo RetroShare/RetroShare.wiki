@@ -86,7 +86,7 @@ See also:
 * [Issues, Pull requests, git](https://github.com/RetroShare/RetroShare)
 
 ### External links
-
+* [http://retroshare.sourceforge.net/wiki/](http://retroshare.sourceforge.net/wiki/index.php/Main_Page) - Previous official RetroShare wiki (updated until 2015, will have to be moved here)
 * http://retroshare.org - RetroShare main web site
 * https://retroshareteam.wordpress.com/ - RetroShare developer blog
 * http://retroshare.wikidot.com - Unofficial wiki
