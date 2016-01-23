@@ -7,7 +7,7 @@ All pages in this namespace are licensed under the [GNU General Public License](
 
 ## Main concepts
 
-* [[What is Retroshare? and why another peer to peer network?|What is RetroShare]]
+* [[What is RetroShare?|What is RetroShare?]] and why another peer to peer network?
 * [[Security model|Documentation: Security Model]]
 * [[What is the Password for?|Documentation: Password]]
 * [[GUI|Documentation: GUI]]
@@ -20,12 +20,12 @@ All pages in this namespace are licensed under the [GNU General Public License](
 * [[RetroShare Links|Documentation: RetroShare Links]]
 * [[Filesharing|Documentation: Filesharing]]
   * [[RetroShare collection files|Documentation: RetroShare Collection Files]]
-* [[RetroShare and Firewalls|Documentation: Firewalls]]
+* [[RetroShare and Firewalls|Documentation: Firewalls]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Documentation:Firewalls)
 * [[Commandline options for Retroshare|Documentation: Commandline Options]]
 
 ### Tutorials
 
-* [[Frequently Asked Questions]]
+* [[Frequently Asked Questions|Frequently-Asked-Questions]]
 * [[Installation Guide|Documentation: Installation Guide]]
 * [[How to backup the data of your RetroShare|Documentation: Configuration Files]]
 * [[How to run Retroshare on an additional computer|Frequently Asked Questions]]
