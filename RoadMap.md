@@ -9,7 +9,7 @@ Done:
 * :white_check_mark: Implement Contact list for People
 
 Todo:
-* :white_medium_square: Implement QtAV to RetroShare and this https://github.com/RetroShare/RetroShare/issues/16
+* :white_medium_square: Voip Plugin: https://github.com/RetroShare/RetroShare/issues/16
 * :white_medium_square: Enable CIRCLES (needs some additional crypto, but we're close) 
 * :white_medium_square: Make distant chat more reliable (ensure transport) 
 * :white_medium_square: Make the GUI less complicated for newcomers 
