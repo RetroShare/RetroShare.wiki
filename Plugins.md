@@ -1,5 +1,5 @@
 # Standard Plugins
-The following plugins are generally part of downloaded/installed packages and are included with the standard source code downloads.
+The following plugins are generally part of downloaded/installed packages and are included with the standard source code downloads. You may need to download and install additional development libraries to compile.
 
 ## VOIP
 
