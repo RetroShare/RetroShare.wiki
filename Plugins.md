@@ -28,6 +28,10 @@ Restart RetroShare, enabling the plugin when asked. You can change settings in O
 
 # Additional Plugins
 ## FriendMap
+Displays a globe, with location of friends on it.
+
 Under active development, works with 0.6.0 and Qt5, from <https://github.com/chozabu/FriendMap>
 ## Lua4RS
+Allows Lua scripts to run under RetroShare for various administrative tasks.
+
 Under active development, works with 0.6.0 and Qt5, from <https://github.com/sehraf/Lua4RS>
