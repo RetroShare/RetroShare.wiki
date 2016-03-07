@@ -39,7 +39,9 @@ RetroShare team produces an [[Open Source|Open-Source]] and free software projec
 
 * [[Installation Guide, and Quickstart|Installation-Guide]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Documentation:Installation_Guide)
 
-* [[Options and Plugins|Configuration-and-Tools]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Configuration_and_Tools)
+* [[Options|Configuration-and-Tools]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Configuration_and_Tools)
+
+* [[Plugins]](https://github.com/RetroShare/RetroShare/wiki#plugins)
 
 ### Compile RetroShare Yourself
 
