@@ -1,10 +1,27 @@
-# VOIP
+# Standard Plugins
+The following plugins are generally part of downloaded/installed packages and are included with the standard source code downloads.
+
+## VOIP
 
 VOIP provides video and voice communications with other friends who have the facilities. 
 
-This plugin is part of the source code package and is generally part of downloaded packages
+To compile and use (for Gnu/Linux):
+    cd [your retroshare folder]/plugins/VOIP
+    qmake && make clean && make
+    cp lib*.so ~/.retroshare/extensions6
 
-#FeedReader
+Restart RetroShare, enabling the plugin when asked. You can change settings in Options->VOIP.
+
+## FeedReader
 
 FeedReader acts as an RSS feed collector for RetroShare, gathering selected news feeds into RetroShare.
 
+To compile and use (for Gnu/Linux):
+    cd [your retroshare folder]/plugins/VOIP
+    qmake && make clean && make
+    cp lib*.so ~/.retroshare/extensions6
+
+Restart RetroShare, enabling the plugin when asked. You can change settings in Options->FeedReader.
+
+
+# Additional Plugins
