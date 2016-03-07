@@ -7,7 +7,7 @@ VOIP provides video and voice communications with other friends who have the fac
 
 To compile and use (for Gnu/Linux):
 
-    cd [your retroshare folder]/plugins/VOIP
+    cd [your retroshare source folder]/plugins/VOIP
     qmake && make clean && make
     cp lib*.so ~/.retroshare/extensions6
 
@@ -19,7 +19,7 @@ FeedReader acts as an RSS feed collector for RetroShare, gathering selected news
 
 To compile and use (for Gnu/Linux):
 
-    cd [your retroshare folder]/plugins/VOIP
+    cd [your retroshare source folder]/plugins/VOIP
     qmake && make clean && make
     cp lib*.so ~/.retroshare/extensions6
 
