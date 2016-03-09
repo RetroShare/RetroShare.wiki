@@ -45,7 +45,8 @@ RetroShare team produces an [[Open Source|Open-Source]] and free software projec
 
 ### Compile RetroShare Yourself
 
-→ Main article: [[Compile]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Compile)
+* Main article: [[Compile]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Compile)
+* [Compile on Gnu/Linux](https://github.com/RetroShare/RetroShare/wiki/Compile)
 
 ### Support / Get Help
 
