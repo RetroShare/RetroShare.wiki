@@ -63,6 +63,7 @@ Packagers can use PREFIX and LIB_DIR to customize the installation paths:
 You need to place sqlcipher so that the hierarchy is:
 
 retroshare
+
       |
       +--- trunk
       |
@@ -96,6 +97,6 @@ That also works with a retroshare GUI of course.
 
 ## Compile and run tests
 
-   qmake CONFIG+=tests
-   make
-   tests/unittests/unittests
+    qmake CONFIG+=tests
+    make
+    tests/unittests/unittests
