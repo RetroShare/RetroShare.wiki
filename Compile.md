@@ -1,4 +1,4 @@
-@ Compilation on Linux
+# Compilation on Linux
 
 ## Install package dependencies:
 ### Debian/Ubuntu
