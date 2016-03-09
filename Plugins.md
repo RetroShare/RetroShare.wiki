@@ -31,6 +31,7 @@ Restart RetroShare, enabling the plugin when asked. You can change settings in O
 Displays a globe, with location of friends on it.
 
 Under active development, works with 0.6.0 and Qt5, from <https://github.com/chozabu/FriendMap>
+
 ## Lua4RS
 Allows Lua scripts to run under RetroShare for various administrative tasks.
 
@@ -38,5 +39,7 @@ Under active development, works with 0.6.0 and Qt5, from <https://github.com/seh
 
 ## RetroChess
 Play one game of chess against another player.
+
 Developmental and may have bugs.
-Under developlment, please report any issues on github page, from <https://github.com/chozabu/RetroChess>.
+
+Under development, please report any issues on github page, from <https://github.com/chozabu/RetroChess>.
