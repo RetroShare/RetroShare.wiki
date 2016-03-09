@@ -34,4 +34,9 @@ Under active development, works with 0.6.0 and Qt5, from <https://github.com/cho
 ## Lua4RS
 Allows Lua scripts to run under RetroShare for various administrative tasks.
 
-Under active development, works with 0.6.0 and Qt5, from <https://github.com/sehraf/Lua4RS>
+Under active development, works with 0.6.0 and Qt5, from <https://github.com/sehraf/Lua4RS>.
+
+## RetroChess
+Play one game of chess against another player.
+Developmental and may have bugs.
+Under developlment, please report any issues on github page, from <https://github.com/chozabu/RetroChess>.
