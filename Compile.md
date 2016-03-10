@@ -35,6 +35,7 @@
 
 ### Compile
 
+    cd ~/retroshare
     cd trunk
     qmake CONFIG+=debug
     make
