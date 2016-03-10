@@ -41,13 +41,15 @@ RetroShare team produces an [[Open Source|Open-Source]] and free software projec
 * [[Options|Configuration-and-Tools]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Configuration_and_Tools)
 * [Plugins](https://github.com/RetroShare/RetroShare/wiki/plugins)
 
-### Compile RetroShare Yourself
-
+### Compile It Yourself
+#### RetroShare
 * Main article: [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Compile)
 * [Gnu/Linux](https://github.com/RetroShare/RetroShare/wiki/Compile)
 * [Windows](https://github.com/RetroShare/RetroShare/wiki/Compile_windows)
 * [MacOSX](https://github.com/RetroShare/RetroShare/wiki/Compile_macosx)
-
+#### Distributed Plugins
+* [VOIP](https://github.com/RetroShare/RetroShare/wiki/Compile_VOIP)
+* [FeedReader](https://github.com/RetroShare/RetroShare/wiki/Compile_FeedReader)
 ### Support / Get Help
 
 * [[FAQ|Frequently-Asked-Questions]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Frequently_Asked_Questions)
