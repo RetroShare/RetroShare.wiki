@@ -1,7 +1,7 @@
-# Compilation on Linux
+## Compilation on Linux
 
-## Install package dependencies:
-### Debian/Ubuntu
+### Install package dependencies:
+#### Debian/Ubuntu
 
     sudo apt-get install libglib2.0-dev libupnp-dev qt4-dev-tools \
        libqt4-dev libssl-dev libxss-dev libgnome-keyring-dev libbz2-dev \
@@ -9,31 +9,37 @@
        libspeex-dev libspeexdsp-dev libxslt1-dev libcurl4-openssl-dev \
        libopencv-dev tcl8.5 libmicrohttpd-dev
 
-### openSUSE
+#### openSUSE
 
     sudo zypper install gcc-c++ libqt4-devel libgnome-keyring-devel \
        glib2-devel speex-devel libssh-devel protobuf-devel libcurl-devel \
        libxml2-devel libxslt-devel sqlcipher-devel libmicrohttpd-devel \
        opencv-devel speexdsp-devel libupnp-devel libavcodec-devel
 
-### Arch Linux
+#### Arch Linux
 
     pacman -S base-devel libgnome-keyring libmicrohttpd libupnp libxslt \
        libxss opencv qt4 speex sqlcipher
 
-## Checkout the source code
+### Checkout the source code
 
     mkdir ~/retroshare
     cd ~/retroshare 
     git clone https://github.com/RetroShare/RetroShare.git trunk
+### Set Version Numbers
 
-## Compile
+    cd ~/retroshare/libretroshare/src
+    ./version_detail.sh
+    cd ~/retroshare/retroshare-gui/src
+    ./version_detail.sh
+
+### Compile
 
     cd trunk
     qmake CONFIG+=debug
     make
 
-## Install
+### Install
 
     sudo make install
 
@@ -42,7 +48,7 @@ The executables produced will be:
      /usr/bin/RetroShare06
      /usr/bin/RetroShare06-nogui
 
-## Compile only retroshare-nogui
+### Compile only retroshare-nogui
 
 If you want to run RetroShare on a server and don’t need the gui and plugins, you can run the following commands to only compile/install the nogui version:
 
@@ -50,7 +56,7 @@ If you want to run RetroShare on a server and don’t need the gui and plugins, 
     make retroshare-nogui
     sudo make retroshare-nogui-install_subtargets
 
-## For packagers
+### For packagers
 
 Packagers can use PREFIX and LIB_DIR to customize the installation paths:
 
@@ -79,7 +85,7 @@ retroshare
     make
     cd ..
 
-## Using retroshare-nogui & webUI
+### Using retroshare-nogui & webUI
 
 The webUI needs to be enabled as a parameter option in retroshare-nogui:
 
@@ -95,7 +101,7 @@ To access your web UI from a distance, just open a SSH tunnel on it:
 
 That also works with a retroshare GUI of course.
 
-## Compile and run tests
+### Compile and run tests
 
     qmake CONFIG+=tests
     make
