@@ -1,7 +1,8 @@
 ## Install Dependencies
 ### Gnu/Linux
 
-    sudo apt-get install libspeex-dev libspeexdsp-dev libopencv-dev libavcodec-dev libavutil-dev
+    sudo apt-get install libspeex-dev libspeexdsp-dev\
+         libopencv-dev libavcodec-dev libavutil-dev
 
 ## Compile
 
