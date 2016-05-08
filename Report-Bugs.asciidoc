@@ -47,13 +47,13 @@ Find the process id, then launch `gdb` and then type in `gdb` command line +atta
 
 Then you can display all threads at once (necessary for detecting deadlocks) using:
 
-+thread apply all bt full+
+    thread apply all bt full
 
-Read online about link:https://sourceware.org/gdb/current/onlinedocs/gdb/index.html[advanced gdb usage]
+Read more online about link:https://sourceware.org/gdb/current/onlinedocs/gdb/index.html[advanced gdb usage]
 
 If you want a gui for gdb try QtCreator. In QtCreator you don't have to remember line numbers to set breakpoints, you can set them with a single click.
 
 
 === Create a new issue
 
-If you are sure that you found a bug and that you have all information needed, you can enter a bug in our link:https://github.com/RetroShare/RetroShare/issues[Tracker] please provide as much information as possible in your report. We try to answer all your reports, but there are so many that sometimes we simply don't have the time to do so. The more sound details you provide about your issue, the better the chance that we will investigate it fully.
+If you are sure that you found a bug and that you have all information needed, you can enter a bug in our link:https://github.com/RetroShare/RetroShare/issues[Tracker] please provide as much information as possible in your report, including operating system and version, Qt version and RetroShare06 revision. We try to answer all your reports, but there are so many that sometimes we simply don't have the time to do so. The more details you provide about your issue, the better the chance that we will investigate it fully.
