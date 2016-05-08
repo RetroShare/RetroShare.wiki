@@ -31,9 +31,9 @@ So you still think you found a bug? Great!
 
 The developers need your feedback. On Gnu/Linux, you can do this by;
 
-1. Build RetroShare.
+1. Build RetroShare06.
 
-2. Run RetroShare in debugging mode `gdb ./RetroShare`
+2. Run RetroShare06 in debugging mode `gdb ./RetroShare`
 
 3. If and when it crashes, ask for a full stack trace `bt trace full`
 
@@ -47,7 +47,27 @@ Find the process id, then launch `gdb` and then type in `gdb` command line +atta
 
 Then you can display all threads at once (necessary for detecting deadlocks) using:
 
-    thread apply all bt full
+    thread apply all bt trace full
+
+Alternatively:
+
+- at prompt, start `gdb`
+
+- <gdb> set logging on
+
+- <gdb> handle SIGPIPE ignore nopass nostop noprint
+
+- <gdb> exec-file ./RetroShare06
+
+- <gdb> run
+
+- when and if RetroShare hangs, press CTRL+C
+
+- <gdb> thread apply all bt trace full
+
+- <gdb> quit
+
+Now create issue, and copy/paste the contents of gdb.txt to the issue.
 
 Read more online about link:https://sourceware.org/gdb/current/onlinedocs/gdb/index.html[advanced gdb usage]
 
