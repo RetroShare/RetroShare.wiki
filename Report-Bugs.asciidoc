@@ -8,7 +8,6 @@ It may sound strange, but many of the bug reports we get are not really bugs at 
 
 Please check the following:
 
-
 === Version
 Are you using the latest version of RetroShare?
 
@@ -31,27 +30,27 @@ So you still think you found a bug? Great!
 
 The developers need your feedback. On Gnu/Linux, you can do this by;
 
-1. Build RetroShare06.
+If RetroShare was running and locked or crashed:
 
-2. Run RetroShare06 in debugging mode `gdb ./RetroShare`
+- at terminal prompt, find PID by +ps -eaf | grep -i retroshare06+
 
-3. If and when it crashes, ask for a full stack trace `bt trace full`
+- at prompt start +gdb+
 
-If the problem is that your RetroShare hangs (due to a deadlock), you might want to:
+- <gdb> set logging on gdb.txt
 
-- either stop it, using +Ctrl+C+ in +gdb+
+- <gdb> attach [PID]
 
-- or attach to it with +gdb+
+- <gdb> thread apply all bt full
 
-Find the process id, then launch `gdb` and then type in `gdb` command line +attach [pid]+ replacing [pid] with the process id of RetroShare.
+- <gdb> Continue pressing ENTER until all threads written to the log file
 
-Then you can display all threads at once (necessary for detecting deadlocks) using:
+- <gdb> thread apply all bt full 10
 
-    thread apply all bt trace full
+- <gdb> quit
 
 Alternatively:
 
-- at prompt, start `gdb`
+- at prompt, start +gdb+
 
 - <gdb> set logging on
 
@@ -65,6 +64,10 @@ Alternatively:
 
 - <gdb> thread apply all bt trace full
 
+- Keep pressing Enter to extract all the stack information to the log file
+
+- <gdb> thread apply all bt trace full 10 <- This extracts top 10 threads, is optional
+
 - <gdb> quit
 
 Now create issue, and copy/paste the contents of gdb.txt to the issue.
@@ -73,6 +76,15 @@ Read more online about link:https://sourceware.org/gdb/current/onlinedocs/gdb/in
 
 If you want a gui for gdb try QtCreator. In QtCreator you don't have to remember line numbers to set breakpoints, you can set them with a single click.
 
+To attempt to find the issue, before +<gdb> quit+,
+
+- <gdb> info threads
+
+- <gdb> thread [1..10]
+
+- <gdb> bt
+
+If you find the same information in two threads, eureka, you have found the problem. Report it by adding information to an existing issue or create a new issue.
 
 === Create a new issue
 
