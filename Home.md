@@ -9,7 +9,7 @@ Articles under the [GNU General Public License](http://www.gnu.org/copyleft/gpl.
   2. [RetroShare is available on several OS](https://github.com/RetroShare/RetroShare/wiki#retroshare-is-available-on-several-os)
 2. [Use](https://github.com/RetroShare/RetroShare/wiki#use)
   1. [Get started](https://github.com/RetroShare/RetroShare/wiki#get-started)
-  2. [Compile RetroShare Yourself](https://github.com/RetroShare/RetroShare/wiki#compile-retroshare-yourself)
+  2. [Compile RetroShare Yourself](https://github.com/RetroShare/RetroShare/wiki#compile-it-yourself)
   3. [Support / Get Help](https://github.com/RetroShare/RetroShare/wiki#support--get-help)
   4. [Tips and Tricks](https://github.com/RetroShare/RetroShare/wiki#tips-and-tricks)
   5. [More Information](https://github.com/RetroShare/RetroShare/wiki#more-information)
