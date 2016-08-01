@@ -7,10 +7,10 @@ Done:
 * :white_check_mark: Signed Forums/Lobbies
 * :white_check_mark: Reputation System
 * :white_check_mark: Implement Contact list for People
+* :white_check_mark: Enable CIRCLES
 
 Todo:
 * :white_medium_square: Voip Plugin: https://github.com/RetroShare/RetroShare/issues/16
-* :white_medium_square: Enable CIRCLES (needs some additional crypto, but we're close) 
 * :white_medium_square: Make distant chat more reliable (ensure transport) 
 * :white_medium_square: Make the GUI less complicated for newcomers 
 * :white_medium_square: Implement a differential file list sharing system 
