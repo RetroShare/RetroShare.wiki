@@ -41,6 +41,11 @@ and set it as C++ coding style for RetroShare project.
 
 == Bad Practices
 
+=== Overlook compiler warnings
+
+Compiler warning are not to annoy the developers but to help them to avoid dangerous code, when a compiler warn about something on your code you must take in account, and make sure your compiler warnings count is *0* before pushing to the repository. The fact that the compiler warning on the code hosted on the repository is 0 is very important because if your modification introduce a warning (aka potential error) you will notice it easily, instead if the code on the repository have already compilers warnings it is unlikely that you will pay attention to the ones you just introduced in your last modification.
+
+
 === Code Copy/Paste
 
 Avoid copy pasting code around as this is a common source of bugs, instead
