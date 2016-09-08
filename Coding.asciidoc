@@ -35,7 +35,7 @@ look ugly to facilitate code editing and diff also on small screens.
 
 If you use link:https://en.wikipedia.org/wiki/Qt_Creator[Qt Creator] you can
 download and import
-link:retroshare://file?name=Qt_Creator_RetroShare_coding_style_settings.xml&size=1942&hash=86840c183dd7830447009e330bf9d3abee270fce[RetroShare Qt Creator coding style]
+link:Qt_Creator_RetroShare_coding_style_settings.xml[RetroShare Qt Creator coding style]
 and set it as C++ coding style for RetroShare project.
 
 
