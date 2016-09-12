@@ -1,5 +1,5 @@
 Start by getting the RetroShare code from our
-link:https://github.com/RetroShare/RetroShare[git repoistory].
+link:https://github.com/RetroShare/RetroShare[git repository].
 
 Then make sure to read the
 link:https://github.com/RetroShare/RetroShare/blob/master/README.md[README.md]
