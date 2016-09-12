@@ -83,7 +83,7 @@ public:
 	virtual int notifyEvent(NetInterface * /*ni*/, int /*event*/,
 	    const sockaddr_storage & /*remote_peer_address*/)
 	{ return 0; }
-
+};
 
 class pqiloopback: public PQInterface
 {
@@ -96,3 +96,38 @@ class pqiloopback: public PQInterface
 
 Pay attention to the type of parameters as the compiler do, or you will end up
 having a difficult to tackle down unexpected behaviour.
+
+=== Unused named parameters casting
+
+When implementing a method that does have unused parameters for a good reason,
+like to match the type of an interface, you should avoid to use unuseful cast
+to avoid compiler warning:
+
+[source,cpp]
+-------------------------------------------------------------------------------
+
+class pqiloopback: public PQInterface
+{
+	virtual int notifyEvent(NetInterface *ni, int event,
+	    const sockaddr_storage & remote_peer_address)
+	{
+		(void) ni; (void) event; (void) remote_peer_address;
+		return 1;
+	}
+};
+
+-------------------------------------------------------------------------------
+
+instead comment the parameter name:
+
+[source,cpp]
+-------------------------------------------------------------------------------
+
+class pqiloopback: public PQInterface
+{
+	virtual int notifyEvent(NetInterface * /*ni*/, int /*event*/,
+	    const sockaddr_storage & /*remote_peer_address*/)
+	{ return 1; }
+};
+
+-------------------------------------------------------------------------------
