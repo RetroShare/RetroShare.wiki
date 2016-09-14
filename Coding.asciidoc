@@ -35,8 +35,12 @@ look ugly to facilitate code editing and diff also on small screens.
 
 If you use link:https://en.wikipedia.org/wiki/Qt_Creator[Qt Creator] you can
 download and import
-link:Qt_Creator_RetroShare_coding_style_settings.xml[RetroShare Qt Creator coding style]
-and set it as C++ coding style for RetroShare project.
+link:Qt_Creator_RetroShare_C++_coding_style.xml[RetroShare Qt Creator C++ coding style]
+and
+link:Qt_Creator_RetroShare_QML_coding_style.xml[RetroShare Qt Creator QML coding style]
+and set it as coding style for RetroShare project, pay attention that at moment
+Qt Creator is not capable of enforcing Allman indent style on QML files so you
+will have to do it by yourself.
 
 
 == Bad Practices
