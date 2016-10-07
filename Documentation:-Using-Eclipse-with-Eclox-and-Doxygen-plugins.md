@@ -1,1 +1,0 @@
-See how-to [here](https://github.com/theolind/mahm3lib/wiki/Integrating-Doxygen-with-Eclipse).
